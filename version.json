@@ -1,0 +1,129 @@
+{
+  "version": "5.1",
+  "date": "2026-12-20",
+  "url": "https://github.com/Abdullayev200/tartiblikun/releases/download/v5.1/TartibliKun_Setup_5.1.exe",
+  "sha256": "b9fad9b19fb4264d41326a7f200aeab0d27a66bdfaa60a7242a55b865397f33a",
+  "size": 151232345,
+  "notes": {
+  "uz": [
+    "5 ta yangi til: koreys, ozarbayjon, hind, arab va uyg'ur — jami 15 ta til",
+    "Arab va uyg'ur tillarida butun interfeys o'ngdan chapga ishlaydi",
+    "Til endi bir zumda almashadi",
+    "Tug'ilgan sana uchun yangi aylanadigan baraban",
+    "Namunaviy vazifalar nomi dastur tiliga avtomatik o'giriladi",
+    "O'rnatuvchida ham 15 ta til"
+  ],
+  "ru": [
+    "5 новых языков: корейский, азербайджанский, хинди, арабский и уйгурский — всего 15 языков",
+    "На арабском и уйгурском весь интерфейс работает справа налево",
+    "Язык теперь переключается мгновенно",
+    "Новый выбор даты рождения с прокручиваемыми барабанами",
+    "Названия встроенных задач автоматически переводятся на язык программы",
+    "В установщике тоже 15 языков"
+  ],
+  "en": [
+    "5 new languages: Korean, Azerbaijani, Hindi, Arabic and Uyghur — 15 in total",
+    "In Arabic and Uyghur the whole interface runs right to left",
+    "Switching languages is now instant",
+    "New birth date picker with scrolling wheels",
+    "Built-in task names now follow the app language automatically",
+    "The installer speaks 15 languages too"
+  ],
+  "es": [
+    "5 idiomas nuevos: coreano, azerí, hindi, árabe y uigur — 15 en total",
+    "En árabe y uigur toda la interfaz va de derecha a izquierda",
+    "Cambiar de idioma ahora es instantáneo",
+    "Nuevo selector de fecha de nacimiento con ruedas",
+    "Los nombres de las tareas incluidas siguen el idioma de la app",
+    "El instalador también tiene 15 idiomas"
+  ],
+  "pt": [
+    "5 novos idiomas: coreano, azerbaijano, hindi, árabe e uigur — 15 no total",
+    "Em árabe e uigur toda a interface funciona da direita para a esquerda",
+    "A troca de idioma agora é instantânea",
+    "Novo seletor de data de nascimento com rodas giratórias",
+    "Os nomes das tarefas prontas seguem o idioma do app automaticamente",
+    "O instalador também tem 15 idiomas"
+  ],
+  "fr": [
+    "5 nouvelles langues : coréen, azerbaïdjanais, hindi, arabe et ouïghour — 15 au total",
+    "En arabe et en ouïghour, toute l'interface s'affiche de droite à gauche",
+    "Le changement de langue est désormais instantané",
+    "Nouveau sélecteur de date de naissance à molettes",
+    "Les noms des tâches intégrées suivent automatiquement la langue de l'app",
+    "Le programme d'installation parle aussi 15 langues"
+  ],
+  "de": [
+    "5 neue Sprachen: Koreanisch, Aserbaidschanisch, Hindi, Arabisch und Uigurisch — insgesamt 15",
+    "Auf Arabisch und Uigurisch läuft die gesamte Oberfläche von rechts nach links",
+    "Der Sprachwechsel geht jetzt sofort",
+    "Neue Geburtsdatum-Auswahl mit Drehrädern",
+    "Namen der mitgelieferten Aufgaben folgen automatisch der App-Sprache",
+    "Auch das Installationsprogramm hat 15 Sprachen"
+  ],
+  "tr": [
+    "5 yeni dil: Korece, Azerbaycan Türkçesi, Hintçe, Arapça ve Uygurca — toplam 15 dil",
+    "Arapça ve Uygurcada tüm arayüz sağdan sola çalışır",
+    "Dil değiştirme artık anında",
+    "Doğum tarihi için yeni döner çark seçici",
+    "Hazır görev adları uygulama diline otomatik uyar",
+    "Kurulum programında da 15 dil var"
+  ],
+  "id": [
+    "5 bahasa baru: Korea, Azerbaijan, Hindi, Arab, dan Uighur — total 15 bahasa",
+    "Dalam bahasa Arab dan Uighur seluruh antarmuka berjalan dari kanan ke kiri",
+    "Ganti bahasa kini instan",
+    "Pemilih tanggal lahir baru dengan roda gulir",
+    "Nama tugas bawaan otomatis mengikuti bahasa aplikasi",
+    "Penginstal juga tersedia dalam 15 bahasa"
+  ],
+  "zh": [
+    "新增 5 种语言：韩语、阿塞拜疆语、印地语、阿拉伯语和维吾尔语，共 15 种",
+    "阿拉伯语和维吾尔语下整个界面从右向左显示",
+    "切换语言现在即时生效",
+    "全新滚轮式出生日期选择器",
+    "内置任务名称会自动跟随应用语言",
+    "安装程序同样支持 15 种语言"
+  ],
+  "ko": [
+    "새 언어 5개: 한국어, 아제르바이잔어, 힌디어, 아랍어, 위구르어 — 총 15개 언어",
+    "아랍어와 위구르어에서는 전체 화면이 오른쪽에서 왼쪽으로 표시됩니다",
+    "언어 전환이 이제 즉시 이루어집니다",
+    "휠을 굴려 고르는 새 생년월일 선택기",
+    "기본 제공 작업 이름이 앱 언어를 자동으로 따라갑니다",
+    "설치 프로그램도 15개 언어를 지원합니다"
+  ],
+  "az": [
+    "5 yeni dil: koreya, azərbaycan, hind, ərəb və uyğur — cəmi 15 dil",
+    "Ərəb və uyğur dillərində bütün interfeys sağdan sola işləyir",
+    "Dil indi bir anda dəyişir",
+    "Doğum tarixi üçün fırlanan çarxlı yeni seçici",
+    "Hazır tapşırıqların adları tətbiqin dilinə avtomatik uyğunlaşır",
+    "Quraşdırıcıda da 15 dil var"
+  ],
+  "hi": [
+    "5 नई भाषाएँ: कोरियाई, अज़रबैजानी, हिंदी, अरबी और उइग़ुर — कुल 15 भाषाएँ",
+    "अरबी और उइग़ुर में पूरा इंटरफ़ेस दाएँ से बाएँ चलता है",
+    "भाषा बदलना अब तुरंत होता है",
+    "जन्म तिथि चुनने के लिए नया घूमने वाला पहिया",
+    "पहले से बने कार्यों के नाम अपने आप ऐप की भाषा में आ जाते हैं",
+    "इंस्टॉलर भी 15 भाषाओं में है"
+  ],
+  "ar": [
+    "5 لغات جديدة: الكورية والأذربيجانية والهندية والعربية والأويغورية — 15 لغة في المجموع",
+    "في العربية والأويغورية تعمل الواجهة بالكامل من اليمين إلى اليسار",
+    "تبديل اللغة أصبح فوريًا",
+    "أداة جديدة لاختيار تاريخ الميلاد بعجلات دوّارة",
+    "أسماء المهام الجاهزة تتبع لغة التطبيق تلقائيًا",
+    "برنامج التثبيت متاح أيضًا بـ 15 لغة"
+  ],
+  "ug": [
+    "5 يېڭى تىل: كورېيەچە، ئەزەربەيجانچە، ھىندىچە، ئەرەبچە ۋە ئۇيغۇرچە — جەمئىي 15 تىل",
+    "ئەرەبچە ۋە ئۇيغۇرچىدا پۈتۈن كۆرۈنمە يۈز ئوڭدىن سولغا ئىشلەيدۇ",
+    "تىل ئالماشتۇرۇش ئەمدى دەرھال بولىدۇ",
+    "تۇغۇلغان كۈن ئۈچۈن ئايلىنىدىغان يېڭى بارابان",
+    "تەييار ۋەزىپىلەرنىڭ نامى پروگرامما تىلىغا ئاپتوماتىك ئۆزگىرىدۇ",
+    "قاچىلىغۇچىمۇ 15 تىلدا"
+  ]
+}
+}
